@@ -11,10 +11,10 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_bloc: ^8.1.6
-  fluttertoast: ^8.2.8
+  fluttertoast: ^8.2.9
   http: ^1.2.2
   image_cropper: ^8.0.2
-  image_gallery_saver: ^2.0.3
+  # image_gallery_saver: ^2.0.3
   image_picker: ^1.1.2
   path_provider: ^2.1.4
   permission_handler: ^11.3.1
@@ -67,4 +67,3 @@ flutter:
     - family: RockSalt
       fonts:
         - asset: assets/fonts/RockSalt-Regular.ttf
-

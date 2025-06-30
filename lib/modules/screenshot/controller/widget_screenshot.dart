@@ -41,7 +41,9 @@ class WidgetSSController with StoragePermissionMixin, OverlayLoaderMixin {
       insertFullLoader();
       final boundary = screenshotKey.currentContext!.findRenderObject()
           as RenderRepaintBoundary;
-      final image = await boundary.toImage();
+      final pixelRatio =
+          MediaQuery.of(screenshotKey.currentContext!).devicePixelRatio;
+      final image = await boundary.toImage(pixelRatio: pixelRatio);
       final byteData = await image.toByteData(format: ui.ImageByteFormat.png);
       final pngBytes = byteData?.buffer.asUint8List();
       if (pngBytes == null) throw Exception("Image SS bytes null");

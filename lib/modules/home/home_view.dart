@@ -89,7 +89,6 @@ class HomeView extends StatelessWidget {
                   context.read<TextHandlerCubit>().resetState();
                   context.read<ImageToolsCubit>().reset();
                   break;
-                default:
               }
             },
             style: const ButtonStyle(
