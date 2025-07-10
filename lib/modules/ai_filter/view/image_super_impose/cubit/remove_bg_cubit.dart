@@ -23,7 +23,7 @@ class RemoveBgCubit extends Cubit<RemoveBgCubitState> with OverlayLoaderMixin {
       if (response.isEmpty) throw response;
       return response.isNotEmpty;
     } catch (e) {
-      Fluttertoast.showToast(msg: "AI API failed, try later!");
+      Fluttertoast.showToast(msg: "API failed, try later!");
       emit(_default);
       removeFullLoader();
       return false;
